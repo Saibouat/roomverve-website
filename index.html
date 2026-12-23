@@ -101,7 +101,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-betw
 (function(){
   var saved=null;try{saved=localStorage.getItem('rv-lang')}catch(e){}
   var nav=(navigator.language||'en').toLowerCase();
-  var lang=saved||(nav.indexOf('fr')===0?'fr':'en');
+  var asked=(/[?&]lang=(en|fr)(&|$)/.exec(location.search)||[])[1];
+  var lang=asked||saved||(nav.indexOf('fr')===0?'fr':'en');
   var btn=document.querySelector('.lang-btn'),menu=document.querySelector('.lang-menu');
   function close(){menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}
   function set(l){document.documentElement.lang=l;

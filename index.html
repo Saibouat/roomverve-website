@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RoomVerve — see your own room in a new style</title><meta name="description" content="RoomVerve: pick a style, take one photo, and see your own room in four new looks, with a shopping list.">
-<meta property="og:type" content="website"><meta property="og:site_name" content="RoomVerve"><meta property="og:title" content="RoomVerve — see your own room in a new style"><meta property="og:description" content="Pick a style, take one photo, and see your own room in four new looks, with a shopping list."><meta property="og:url" content="https://roomverve.co.uk/"><meta property="og:image" content="https://roomverve.co.uk/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="RoomVerve — see your own room in a new style"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#F9EFD2">
+<title>RoomVerve — see your own room in a new style</title><meta name="description" content="RoomVerve: take one photo and see your own room in a new style. Compare before and after, then shop the look.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="RoomVerve"><meta property="og:title" content="RoomVerve — see your own room in a new style"><meta property="og:description" content="Take one photo and see your own room in a new style. Compare before and after, then shop the look."><meta property="og:url" content="https://roomverve.co.uk/"><meta property="og:image" content="https://roomverve.co.uk/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="RoomVerve — see your own room in a new style"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#F9EFD2">
 <link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><style>
 :root{--bg:#F9EFD2;--card:#FFFDF6;--ink:#2A2112;--muted:#6E6149;--line:#E7D5A3;--gold:#D4A017;--deep:#8A5E0A;--tint:#FCF0C4}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
@@ -29,6 +29,7 @@ h2{font-size:28px;letter-spacing:-.5px;margin:0 0 16px}
 .card h3{margin:10px 0 6px;font-size:19px}.card p{margin:0;color:var(--muted)}
 .promise{background:var(--tint);border:1px solid var(--line);border-radius:18px;padding:22px}
 .styles{display:flex;flex-wrap:wrap;gap:8px}.styles span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.pair figure{margin:0;position:relative}.pair img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line)}.pair figcaption{position:absolute;left:12px;top:12px;background:var(--card);color:var(--deep);font-weight:700;font-size:15px;border-radius:999px;padding:4px 14px}.note{color:var(--muted);font-size:15px}
 .price{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.price .big{font-size:26px;font-weight:800;color:var(--deep)}
 .doc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px 26px 26px;margin:28px 0}
 .doc h1{font-size:34px;letter-spacing:-.5px}.doc h3{margin-top:28px}
@@ -45,40 +46,55 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-betw
 <main class="wrap">
 <div data-lang="en">
 <div class="hero"><img src="icon.svg" alt="RoomVerve icon"><h1>See your own room in a new style</h1>
-<p>Pick a style, take one photo, and see your room in four new looks, with tips from your guide and a shopping list. Your walls, windows and furniture stay exactly where they are.</p>
+<p>Take one photo and see your room in a new style. Same room, same layout, restyled.</p>
 <div class="badge">Coming soon to Google Play<small>Android app · English and French</small></div></div>
+<section><h2>Before and after</h2><div class="pair"><figure><img src="before.jpg" width="1000" height="666" alt="Our example dining room before"><figcaption>Before</figcaption></figure><figure><img src="after.jpg" width="1000" height="666" alt="The same dining room in the Scandinavian style"><figcaption>After</figcaption></figure></div>
+<p class="note">Our example dining room, restyled by AI in the Scandinavian style.</p></section>
 <section><h2>How it works</h2><div class="steps">
-<div class="card"><span class="n">1</span><h3>Find your style</h3><p>Swipe through seven calm, modern looks and choose the one you love.</p></div>
-<div class="card"><span class="n">2</span><h3>Take one photo</h3><p>Your guide checks the photo and suggests small changes that suit your style.</p></div>
-<div class="card"><span class="n">3</span><h3>See four designs</h3><p>Four restyled versions of your room, each with its own shopping list.</p></div></div></section>
-<section><div class="promise"><h2>Our promise</h2><p>Your walls, windows, doors, floor and ceiling stay exactly as they are in your photo, and your furniture stays where it is. If a design changes them, we redo it free.</p></div></section>
-<section><h2>Seven styles</h2><div class="styles"><span>Warm Minimal</span><span>Scandinavian</span><span>Japandi</span><span>Organic Modern</span><span>Light Coastal</span><span>Modern Country</span><span>Modern Classic</span></div>
-<p style="color:var(--muted)">For homeowners, renters and landlords. Keep your walls, or see them repainted in a pale new colour.</p></section>
+<div class="card"><span class="n">1</span><h3>Add a photo</h3><p>Take one, choose one from your phone, or try our example room.</p></div>
+<div class="card"><span class="n">2</span><h3>Pick a look</h3><p>Choose a style, a wall colour, a light or a new finish.</p></div>
+<div class="card"><span class="n">3</span><h3>Compare, then shop the look</h3><p>Slide between before and after. Save it, share it, or find similar pieces in UK shops.</p></div></div></section>
+<section><h2>More to try</h2><div class="steps">
+<div class="card"><h3>Keep my furniture</h3><p>Turn this on to change mostly the textiles, lamps and small decor.</p></div>
+<div class="card"><h3>Change one thing</h3><p>Tap an item in the picture and say what you want.</p></div>
+<div class="card"><h3>Ask AI</h3><p>Describe your idea in your own words.</p></div></div></section>
+<section><div class="promise"><h2>Your room and its layout</h2><p>We aim to keep your room and its layout. AI can sometimes change a detail: you can report the design in the app.</p></div></section>
+<section><h2>Twelve styles</h2><div class="styles"><span>Warm Minimal</span><span>Scandinavian</span><span>Japandi</span><span>Organic Modern</span><span>Light Coastal</span><span>Modern Country</span><span>Modern Classic</span><span>Parisian Chic</span><span>Soft Boho</span><span>Mid-Century Light</span><span>Soft Industrial</span><span>Mediterranean</span></div>
+<p style="color:var(--muted)">Calm, light looks for homeowners, renters and landlords.</p></section>
 <section><h2>Prices</h2><div class="price">
-<div class="card"><h3>Try it</h3><div class="big">2 free</div><p>Two free redesigns, four designs each.</p></div>
-<div class="card"><h3>RoomVerve Plus</h3><div class="big">£7.99/month</div><p>Up to 30 redesigns a month (fair use). Cancel any time.</p></div>
-<div class="card"><h3>One room</h3><div class="big">£2.99</div><p>One redesign, no subscription.</p></div></div></section>
-<section><h2>Your privacy</h2><p>Your photos and designs are saved on your phone. A photo is only sent to our AI providers to check it and create your designs. Read the <a href="privacy.html">privacy policy</a>.</p>
+<div class="card"><h3>Try it</h3><div class="big">3 free images</div><p>With a small RoomVerve mark.</p></div>
+<div class="card"><h3>RoomVerve Plus, monthly</h3><div class="big">£7.99/month</div><p>Up to 300 images a month, 20 a day, with no mark.</p></div>
+<div class="card"><h3>RoomVerve Plus, yearly</h3><div class="big">£49.99/year</div><p>The same as monthly, paid once a year.</p></div></div>
+<p class="note">UK prices. Plans renew automatically until you cancel in Google Play.</p></section>
+<section><h2>Your privacy</h2><p>Your photos and designs are kept on your phone, with no account needed. To make a design, your photo is sent securely to our AI partners. Black Forest Labs, which draws the designs, may use the pictures it receives to improve its AI and may show them publicly. Please photograph rooms, not people. Read the <a href="privacy.html">privacy policy</a>.</p>
 <p>Questions? Email <a href="mailto:hello@roomverve.co.uk">hello@roomverve.co.uk</a>.</p></section>
 </div>
 <div data-lang="fr">
 <div class="hero"><img src="icon.svg" alt="Icône RoomVerve"><h1>Votre propre pièce dans un nouveau style</h1>
-<p>Choisissez un style, prenez une photo et découvrez votre pièce sous quatre nouveaux looks, avec les conseils de votre guide et une liste d’achats. Vos murs, fenêtres et meubles restent exactement à leur place.</p>
+<p>Prenez une photo et découvrez votre pièce dans un nouveau style. Même pièce, même disposition, nouveau look.</p>
 <div class="badge">Bientôt sur Google Play<small>Application Android · anglais et français</small></div></div>
+<section><h2>Avant et après</h2><div class="pair"><figure><img src="before.jpg" width="1000" height="666" alt="Notre salle à manger d’exemple, avant"><figcaption>Avant</figcaption></figure><figure><img src="after.jpg" width="1000" height="666" alt="La même salle à manger dans le style scandinave"><figcaption>Après</figcaption></figure></div>
+<p class="note">Notre salle à manger d’exemple, relookée par IA dans le style scandinave.</p></section>
 <section><h2>Comment ça marche</h2><div class="steps">
-<div class="card"><span class="n">1</span><h3>Trouvez votre style</h3><p>Faites défiler sept looks calmes et modernes, et choisissez celui que vous aimez.</p></div>
-<div class="card"><span class="n">2</span><h3>Prenez une photo</h3><p>Votre guide vérifie la photo et propose de petits changements adaptés à votre style.</p></div>
-<div class="card"><span class="n">3</span><h3>Découvrez quatre propositions</h3><p>Quatre versions relookées de votre pièce, chacune avec sa liste d’achats.</p></div></div></section>
-<section><div class="promise"><h2>Notre promesse</h2><p>Vos murs, fenêtres, portes, sol et plafond restent exactement comme sur votre photo, et vos meubles restent à leur place. Si une proposition les modifie, nous la refaisons gratuitement.</p></div></section>
-<section><h2>Sept styles</h2><div class="styles"><span>Minimal chaleureux</span><span>Scandinave</span><span>Japandi</span><span>Moderne organique</span><span>Bord de mer clair</span><span>Campagne moderne</span><span>Classique moderne</span></div>
-<p style="color:var(--muted)">Pour les propriétaires, les locataires et les bailleurs. Gardez vos murs, ou voyez-les repeints dans une nouvelle couleur pâle.</p></section>
+<div class="card"><span class="n">1</span><h3>Ajoutez une photo</h3><p>Prenez-en une, choisissez-en une sur votre téléphone, ou essayez notre pièce d’exemple.</p></div>
+<div class="card"><span class="n">2</span><h3>Choisissez une ambiance</h3><p>Un style, une couleur de mur, une lumière ou une nouvelle finition.</p></div>
+<div class="card"><span class="n">3</span><h3>Comparez, puis achetez ce style</h3><p>Faites glisser entre avant et après. Sauvegardez, partagez, ou trouvez des articles similaires dans des boutiques britanniques.</p></div></div></section>
+<section><h2>À essayer aussi</h2><div class="steps">
+<div class="card"><h3>Garder mes meubles</h3><p>Activez cette option pour changer surtout les textiles, les lampes et la petite décoration.</p></div>
+<div class="card"><h3>Changer un détail</h3><p>Touchez un objet sur l’image et dites ce que vous voulez.</p></div>
+<div class="card"><h3>Demander à l’IA</h3><p>Décrivez votre idée avec vos propres mots.</p></div></div></section>
+<section><div class="promise"><h2>Votre pièce et sa disposition</h2><p>Nous nous efforçons de conserver votre pièce et sa disposition. L’IA peut parfois modifier un détail : vous pouvez signaler la création dans l’application.</p></div></section>
+<section><h2>Douze styles</h2><div class="styles"><span>Minimal chaleureux</span><span>Scandinave</span><span>Japandi</span><span>Moderne organique</span><span>Bord de mer clair</span><span>Campagne moderne</span><span>Classique moderne</span><span>Chic parisien</span><span>Bohème douce</span><span>Mid-century clair</span><span>Industriel doux</span><span>Méditerranéen</span></div>
+<p style="color:var(--muted)">Des ambiances claires et apaisantes pour les propriétaires, les locataires et les bailleurs.</p></section>
 <section><h2>Tarifs</h2><div class="price">
-<div class="card"><h3>Pour essayer</h3><div class="big">2 gratuits</div><p>Deux relookings gratuits, quatre propositions chacun.</p></div>
-<div class="card"><h3>RoomVerve Plus</h3><div class="big">7,99 £/mois</div><p>Jusqu’à 30 relookings par mois (usage raisonnable). Résiliable à tout moment.</p></div>
-<div class="card"><h3>Une pièce</h3><div class="big">2,99 £</div><p>Un relooking, sans abonnement.</p></div></div></section>
-<section><h2>Vos données</h2><p>Vos photos et propositions sont enregistrées sur votre téléphone. Une photo n’est envoyée à nos fournisseurs d’IA que pour la vérifier et créer vos propositions. Lire la <a href="privacy.html">politique de confidentialité</a>.</p>
+<div class="card"><h3>Pour essayer</h3><div class="big">3 images gratuites</div><p>Avec un petit logo RoomVerve.</p></div>
+<div class="card"><h3>RoomVerve Plus, mensuel</h3><div class="big">7,99 £/mois</div><p>Jusqu’à 300 images par mois, 20 par jour, sans logo.</p></div>
+<div class="card"><h3>RoomVerve Plus, annuel</h3><div class="big">49,99 £/an</div><p>Comme le forfait mensuel, payé une fois par an.</p></div></div>
+<p class="note">Prix au Royaume-Uni. Les forfaits se renouvellent automatiquement jusqu’à leur résiliation dans Google Play.</p></section>
+<section><h2>Vos données</h2><p>Vos photos et vos créations sont conservées sur votre téléphone, sans compte. Pour réaliser une création, votre photo est envoyée de façon sécurisée à nos partenaires d’IA. Black Forest Labs, qui dessine les créations, peut utiliser les images reçues pour améliorer son IA et peut les montrer publiquement. Photographiez des pièces, pas des personnes. Lire la <a href="privacy.html">politique de confidentialité</a>.</p>
 <p>Des questions ? Écrivez à <a href="mailto:hello@roomverve.co.uk">hello@roomverve.co.uk</a>.</p></section>
-</div></main>
+</div>
+</main>
 <footer><div class="wrap"><span>© 2026 SAIBOUAT LTD, <span data-lang="en">trading as</span><span data-lang="fr">exerçant sous le nom</span> RoomVerve · <span data-lang="en">Registered in England and Wales, company no. 17587711 · Registered office: 7 Bushberry Court, 91 Wellington Road, Enfield, EN1 2PW</span><span data-lang="fr">Société immatriculée en Angleterre et au pays de Galles, n° 17587711 · Siège social : 7 Bushberry Court, 91 Wellington Road, Enfield, EN1 2PW</span> · <a href="mailto:hello@roomverve.co.uk">hello@roomverve.co.uk</a></span>
 <span><a href="privacy.html"><span data-lang="en">Privacy policy</span><span data-lang="fr">Confidentialité</span></a> · <a href="terms.html"><span data-lang="en">Terms of use</span><span data-lang="fr">Conditions d’utilisation</span></a></span></div></footer>
 <script>
